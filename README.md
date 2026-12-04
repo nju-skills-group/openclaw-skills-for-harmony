@@ -8,7 +8,7 @@
 
 | 路线 | 状态 |
 | --- | --- |
-| 小艺平台 Skill（`xiaoyi-platform`） | 首个指令型候选 `release-notes-generator@0.1.0`，待独立安装与调用验收 |
+| 小艺平台 Skill（`xiaoyi-platform`） | 首个指令型候选 `release-notes-generator@0.1.0`，独立安装及 14 次调用已完成，核心业务通过，行为规范部分遵循；待审 |
 | HarmonyOS 应用 Skill（ArkTS） | 原文件级导入器保留；未完成自动注册、构建和系统调用 |
 | 正式发布 | 0 个；原计划五个 Skill 不计为已完成 |
 

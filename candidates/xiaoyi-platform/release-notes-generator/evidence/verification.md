@@ -1,6 +1,6 @@
 # 接收验收证据（2026-12-04）
 
-**当前候选，不是正式发布。** 此处区分原作者实验、本次静态核对与待执行的独立目标端复测。证据固定在研究仓库提交 `a9b0878a3b2789b5f9408545d8ec59566807ffcc`。
+**当前候选，不是正式发布。** 此处区分原作者实验、本次静态核对与独立目标端复测。证据固定在研究仓库提交 `a9b0878a3b2789b5f9408545d8ec59566807ffcc`。
 
 | 验证项 | 结果 | 证据与限制 |
 | --- | --- | --- |
@@ -12,6 +12,7 @@
 | 目标 W03 | 核心业务通过，语言/格式部分偏差 | [同输入对照](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/a9b0878a3b2789b5f9408545d8ec59566807ffcc/code/ports/release-notes-generator/evidence/work/W03-english-comparison.md)，英文正文正确，前后中文说明、标题层级偏差；未知目标客户端版本及模型 |
 | 平台上架 1.0.0 | 有截图关联记录 | [publication-record.md](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/a9b0878a3b2789b5f9408545d8ec59566807ffcc/code/ports/release-notes-generator/evidence/work/publication-record.md)，资源库/Skill 广场，截图不显示技能标识，未取得导出包；不证明 Work 渠道上架或与 0.1.0 同包 |
 | 0.1.0 本次静态打包 | 可独立重跑 | `pack-xiaoyi.py --candidate --check` 与仓库测试；只证明固定文件、哈希、ZIP 结构，不是运行 |
-| 本次独立安装、模型执行、自动路由及正式发布 | 待执行/未验收 | [复测模板](retest-template.md)，记录具体目标环境、包和实际结果 |
+| 本次独立安装、模型执行、自动路由 | 14 次已完成，核心业务通过，完整规范部分遵循 | [独立复测与原始贴回转录](retest-2026-12-04/README.md)；ZIP 独立哈希通过，安装文件完整性补证见 local-integrity.json；底层模型未知；单次自动路由通过 |
+| 正式发布 | 待审 | 来源及贡献授权、完整性与可复核演示、非作者 Review；不将候选计入正式数量 |
 
 未取得实际运行证据的用例不得记录 PASS；语言、格式等差异需明确判定是否属于正式范围内的可接受限制。核心分类、事实保留、缺输入/链接处理、注入指令不执行是本候选拟采用的关键验收要求。任何真实安全、事实或授权阻断不以通过静态检查替代。当前正式发布数量仍为 0。
