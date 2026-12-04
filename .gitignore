@@ -8,3 +8,9 @@ node_modules/
 .ohos/
 .hvigor/
 build/
+
+# Local generated ZIPs and Python test cache (never commit unreviewed exports).
+/dist/
+__pycache__/
+*.pyc
+/*.zip
