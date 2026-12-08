@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "type": "xiaoyi-platform",
+  "status": "candidate",
+  "slug": "release-notes-generator",
+  "version": "0.1.0",
+  "license": "MIT-0",
+  "source": {
+    "upstream": "sunny0826/release-notes-generator",
+    "upstream_version": "1.0.0",
+    "research_repository": "nju-skills-group/nju-openclaw-harmony-skill",
+    "research_commit": "a9b0878a3b2789b5f9408545d8ec59566807ffcc",
+    "research_path": "code/ports/release-notes-generator/release-notes-generator",
+    "research_pr": 36
+  },
+  "files": {
+    "SKILL.md": {
+      "sha256": "7eea796b0156a7403b1e41f49f6d0c7f810376364564a525d5694df40ed7ed57",
+      "bytes": 3829,
+      "source_blob": "78300fc892cef36ad1bae41e73efae942de57366"
+    },
+    "module.json": {
+      "sha256": "3b5777d9f33a93723a17a18659df4b19ba174ba7673b693266329d5d16ffcc3b",
+      "bytes": 25,
+      "source_blob": "6a3252ea8dfb45eb34284a133945256ab8979e74"
+    }
+  },
+  "test_cases": {
+    "sha256": "f8d5952ea0a0a47d7fa66f51f4f865e98383a823eaed205a15df9f56048054fb",
+    "bytes": 2874,
+    "source_blob": "00c1227b2fa51b937a927659bce38c88b2f1a623"
+  }
+}

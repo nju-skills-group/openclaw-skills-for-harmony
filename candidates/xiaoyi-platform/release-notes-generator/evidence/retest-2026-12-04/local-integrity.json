@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "zip": {
+    "status": "pass_recomputed_on_tester_machine",
+    "name": "release-notes-generator-0.1.0-candidate.zip",
+    "sha256": "b268733213eae43eb0dea805fe649b047f5db589ed123d79880fb56d87e34634"
+  },
+  "installed_files": {
+    "status": "pass_recomputed_on_tester_machine",
+    "method": "本机 Python 标准库独立读取实际安装的两个文件并核对字节数、SHA-256；不修改安装目录。",
+    "files": [
+      {
+        "name": "SKILL.md",
+        "bytes": 3829,
+        "sha256": "7eea796b0156a7403b1e41f49f6d0c7f810376364564a525d5694df40ed7ed57"
+      },
+      {
+        "name": "module.json",
+        "bytes": 25,
+        "sha256": "3b5777d9f33a93723a17a18659df4b19ba174ba7673b693266329d5d16ffcc3b"
+      }
+    ]
+  },
+  "privacy": "不记录本机绝对路径、用户名或账号 ID"
+}

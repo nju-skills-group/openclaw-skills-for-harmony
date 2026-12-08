@@ -1,0 +1,6 @@
+# Preserve byte-level manifests and deterministic Xiaoyi packages across Windows/Linux.
+candidates/xiaoyi-platform/**/package/SKILL.md text eol=lf
+candidates/xiaoyi-platform/**/package/module.json text eol=lf
+candidates/xiaoyi-platform/**/tests/cases.json text eol=lf
+skills/**/package/SKILL.md text eol=lf
+skills/**/package/module.json text eol=lf
