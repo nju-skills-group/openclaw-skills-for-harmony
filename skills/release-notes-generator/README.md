@@ -1,6 +1,6 @@
-# Release Notes Generator — 小艺平台候选 0.1.0
+# Release Notes Generator — 小艺平台 Skill 0.1.0
 
-**已完成独立目标端功能复测，待审阅，不是正式发布。** 本候选接收乙组已入库的 0.1.0 小艺移植包，两个运行文件原样保留。无需鸿蒙 App、ArkTS 脚本、第三方 API、额外凭据配置或额外工具；实际执行仍依赖小艺 Agent 的模型会话。
+**Windows 小艺 Work 独立验收的首个指令型正式包（以发布 PR 合并为准）。** 本包来自乙组已入库的 0.1.0 小艺移植包，两个运行文件原样保留。无需鸿蒙 App、ArkTS 脚本、第三方 API、额外凭据配置或额外工具；实际执行仍依赖小艺 Agent 的模型会话。
 
 ## 支持范围
 
@@ -11,8 +11,8 @@
 在本仓库根目录运行：
 
 ```bash
-python tools/pack-xiaoyi.py --skill=release-notes-generator --candidate --check
-python tools/pack-xiaoyi.py --skill=release-notes-generator --candidate --output=release-notes-generator-0.1.0.zip
+python tools/pack-xiaoyi.py --skill=release-notes-generator --check
+python tools/pack-xiaoyi.py --skill=release-notes-generator --output=release-notes-generator-0.1.0.zip
 ```
 
 ZIP 仅含 `release-notes-generator/SKILL.md`、`release-notes-generator/module.json`。仓库的许可证、测试数据、证据和清单保留在外层，不进入运行包。Python 3.10+，无需第三方依赖。
@@ -27,9 +27,9 @@ ZIP 仅含 `release-notes-generator/SKILL.md`、`release-notes-generator/module.
 
 ## 复测与结论
 
-- [SOURCE.md](SOURCE.md)：原始来源及许可声明；移植贡献授权确认待审阅。
+- [SOURCE.md](SOURCE.md)：原始来源及许可声明；移植贡献许可声明与接收记录。
 - [manifest.json](manifest.json)：固定运行文件及测试用例的哈希。
 - [已有证据与边界](evidence/verification.md)：原平台、目标 Work、已知格式偏差和版本差异。
 - [原九个业务用例](tests/cases.json)与[独立复测记录模板](evidence/retest-template.md)。前期 W01/W02/W03 不是九个 T 用例全部通过。
 
-[2026-12-04 独立复测](evidence/retest-2026-12-04/README.md) 完成九个固定用例、四次重复及一次自动路由，共 14 次；受测核心业务通过，完整语言和输出规范部分遵循。AutoModel 实际底层模型未知，英文正文 5/6、整体英文 2/6；默认维护过滤、额外解释也存在偏差。结果限当前客户端和可见调用记录，不保证自动路由、全英文或安全隔离。用户可明确指定语言并审阅生成结果。许可确认、实际完整性与演示证据、非作者 Review 后再提交正式发布 PR。
+[2026-12-04 独立复测](evidence/retest-2026-12-04/README.md) 完成九个固定用例、四次重复及一次自动路由，共 14 次；受测核心业务通过，完整语言和输出规范部分遵循。AutoModel 实际底层模型未知，英文正文 5/6、整体英文 2/6；默认维护过滤、额外解释也存在偏差。结果限当前客户端和可见调用记录，不保证自动路由、全英文或安全隔离。用户可明确指定语言并审阅生成结果。安装文件完整性已独立核对；发布范围、门禁与审阅要求见 [正式发布记录](evidence/release-review.md)。可复核证据以文本转录和校验记录为主，未提供录屏；不等同于小艺市场上架。

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "type": "xiaoyi-platform",
-  "status": "candidate",
+  "status": "published",
   "slug": "release-notes-generator",
   "version": "0.1.0",
   "license": "MIT-0",
