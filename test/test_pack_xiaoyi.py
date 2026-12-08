@@ -100,14 +100,19 @@ class XiaoyiTests(unittest.TestCase):
             PACK.write_archive(out, b'second')
         self.assertEqual(out.read_bytes(), b'first')
 
-    def test_real_candidate_fixed_blobs(self):
+    def test_real_published_fixed_blobs(self):
         slug = 'release-notes-generator'
-        version, files = PACK.load_package(ROOT, slug, candidate=True)
+        version, files = PACK.load_package(ROOT, slug)
         self.assertEqual(version, '0.1.0')
         expected = {'SKILL.md': '78300fc892cef36ad1bae41e73efae942de57366', 'module.json': '6a3252ea8dfb45eb34284a133945256ab8979e74'}
         for name, data in files.items():
             self.assertEqual(hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest(), expected[name])
-        cases = (ROOT / 'candidates' / 'xiaoyi-platform' / slug / 'tests' / 'cases.json').read_bytes()
+        self.assertFalse((ROOT / 'candidates' / 'xiaoyi-platform' / slug).exists())
+        with self.assertRaisesRegex(ValueError, 'Missing regular directory'):
+            PACK.load_package(ROOT, slug, candidate=True)
+        self.assertEqual(hashlib.sha256(PACK.archive_bytes(slug, files)).hexdigest(),
+                         'b268733213eae43eb0dea805fe649b047f5db589ed123d79880fb56d87e34634')
+        cases = (ROOT / 'skills' / slug / 'tests' / 'cases.json').read_bytes()
         self.assertEqual(hashlib.sha1(b'blob '+str(len(cases)).encode()+b'\0'+cases).hexdigest(), '00c1227b2fa51b937a927659bce38c88b2f1a623')
         self.assertEqual([x['id'] for x in json.loads(cases)], [f'T{i:02}' for i in range(1, 10)])
 

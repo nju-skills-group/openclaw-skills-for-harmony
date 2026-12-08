@@ -2,8 +2,6 @@
 
 本目录是实际移植包的接收与独立复测区，不是正式发布清单。
 
-| 候选 | 目标形态 | 版本 | 状态 |
-| --- | --- | --- | --- |
-| [Release Notes Generator](xiaoyi-platform/release-notes-generator/README.md) | 小艺平台纯指令型 | 0.1.0 | 固定移植包；独立复测 14 次完成，核心业务通过、完整规范部分遵循；许可/作者确认及 Review 待完成 |
+当前无待验收候选（以首个正式发布 PR 合并为准）。此前接收的 [Release Notes Generator 0.1.0](../skills/release-notes-generator/README.md) 已迁入正式发布目录；运行文件、固定测试与原始复测证据保留，历史接收见 [PR #1](https://github.com/nju-skills-group/openclaw-skills-for-harmony/pull/1)。
 
-不要使用 `skills/` 的正式导入接口获取候选。使用显式 `--candidate` 打包并按候选说明测试。研究与完整的原始运行材料保存在研究仓库，不在本目录重复复制可能包含隐私的日志或截图。
+未来候选使用显式 `--candidate` 打包并按候选说明测试。不得将候选计入正式发布数量。

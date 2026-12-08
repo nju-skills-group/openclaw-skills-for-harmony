@@ -4,3 +4,4 @@ candidates/xiaoyi-platform/**/package/module.json text eol=lf
 candidates/xiaoyi-platform/**/tests/cases.json text eol=lf
 skills/**/package/SKILL.md text eol=lf
 skills/**/package/module.json text eol=lf
+skills/**/tests/cases.json text eol=lf

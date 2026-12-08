@@ -2,7 +2,7 @@
   "name": "openclaw-skills-for-harmony",
   "private": true,
   "version": "0.0.0",
-  "description": "HarmonyOS Skill release repository infrastructure; no published skills yet",
+  "description": "HarmonyOS and Xiaoyi Skill release repository",
   "type": "module",
   "scripts": {
     "test": "node --test",
